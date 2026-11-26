@@ -1,0 +1,17 @@
+# Site taken offline at the owner's request on 2026-11-26.
+# Original pages remain in Git; remove this exclusion list to restore publication.
+exclude:
+  - "README.md"
+  - "book/index.html"
+  - "helppoint/index.html"
+  - "icon.svg"
+  - "index.html"
+  - "lyndquote/icon.svg"
+  - "lyndquote/index.html"
+  - "lyndquote/manifest.webmanifest"
+  - "manifest.webmanifest"
+  - "sales/index.html"
+  - "tapcontact/callback-order.css"
+  - "tapcontact/callback-order.js"
+  - "tapcontact/index.html"
+  - "tapcontact/theme.css"
